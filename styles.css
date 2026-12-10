@@ -1,3 +1,80 @@
 .root {
     border: 0;
 }
+
+div {
+    border: solid;
+    border-color: black;
+}
+
+@font-face {
+    font-family: 'Norse';
+    src: url('font/Norse.woff2') format('woff2');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Norse';
+    src: url('font/Norse-Bold.woff2') format('woff2');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+#main-container {
+    display: flex;
+}
+
+#header-left-side, #header-right-side {
+    flex-direction: column;
+    height: 100vh;
+}
+
+#header-left-side {
+    display: flex;
+    background-image: url("./images/halie-west-25xggax4bSA-unsplash.jpg");
+    background-size: auto 100%; 
+    background-position: center;
+    width: 500px;
+    justify-content: space-between;
+}
+
+.banner-logo {
+    display: flex;
+    background-color: rgb(0 0 0 / 0.7);
+    align-items: center;
+    justify-content: center;
+    height: 150px;
+    align-self: stretch;
+    margin-top: 175px;
+}
+
+.container1 {
+    align-self: stretch;
+}
+
+.container2 {
+    display: flex;
+    color: white;
+    justify-content: center;
+}
+
+#logo {
+    width: 100px;
+    height: 100px;
+}
+
+h1 {
+    font-size: 100px;
+    font-family: 'Norse';
+    font-weight: bold;
+    color: white;
+}
+
+a {
+    color: #ffff;
+    text-decoration: none;
+    text-decoration: underline;
+}
