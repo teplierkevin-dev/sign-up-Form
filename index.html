@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Sign up | ODIN</title>
     <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
@@ -16,7 +16,7 @@
                 </div>
             </div>
             <div class="container2">
-                <div>Photo by <a href="https://unsplash.com/fr/photos/plante-a-feuilles-vertes-en-photographie-en-gros-plan-25xggax4bSA">Halie West</a> 
+                <div class="photo-credit">Photo by <a href="https://unsplash.com/fr/photos/plante-a-feuilles-vertes-en-photographie-en-gros-plan-25xggax4bSA">Halie West</a> 
                     on <a href="https://unsplash.com/fr">Unsplash</a></div>
             </div>
         </div>
@@ -45,21 +45,21 @@
                             <div class="row-form">
                                 <div class="field">
                                     <label for="email">email</label>
-                                    <input id="email" name="email" type="email">
+                                    <input id="email" name="email" type="email" required>
                                 </div>
                                 <div class="field">
                                     <label for="phone-number">phone number</label>
-                                    <input type="number" name="phone-number" id="phone-number">
+                                    <input type="tel" name="phone-number" id="phone-number">
                                 </div>
                             </div>
                             <div class="row-form">
                                 <div class="field">
                                     <label for="password">password</label>
-                                    <input id="password" name="password" type="password">
+                                    <input id="password" name="password" type="password" minlength="5" required>
                                 </div>
                                 <div class="field">
                                     <label for="confirm-password">confirm password</label>
-                                    <input type="password" name="confirm-password" id="confirm-password">
+                                    <input type="password" name="confirm-password" id="confirm-password" required >
                                 </div>
                             </div>
                         </div>

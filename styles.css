@@ -1,5 +1,6 @@
-.root {
-    border: 0;
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
 }
 
 @font-face {
@@ -24,7 +25,7 @@
 
 #header-left-side, #header-right-side {
     flex-direction: column;
-    height: 100vh;
+    min-height: 100vh;
 }
 
 #header-left-side {
@@ -78,14 +79,19 @@ a {
     text-decoration: underline;
 }
 
+.photo-credit a { 
+    color: white; 
+}
+
+.log-in a { color: #596d48; font-weight: 700; text-decoration: none; }
+
 div a {
     color: #596D48;
 }
 
 .intro, div[class="card-form"], div[class="form-bottom"] {
     padding-left: 30px;
-    padding-right: 30px;
-    max-width: 1000px;
+    padding-right: 30px;    
     margin-bottom: 20px;
 }
 
@@ -103,10 +109,17 @@ p, h3 {
 
 label {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    font-size: 15px;
+    font-size: 13px;
     font-weight: 500;
     text-transform: uppercase;
     display: block;
+}
+
+div[class="card-form"] {
+    background: white;
+    box-shadow: 0 4px 6px rgb(0 0 0 / 0.08);
+    padding-bottom: 15px;  
+    padding-top: 10px;  
 }
 
 .group-input {
@@ -124,8 +137,32 @@ label {
 
 button {
     background-color: #596D48;
+    border: none;
+    cursor: pointer;
+    margin: 10px 0;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    width: 200px;
+    height: 40px;
+    border-radius: 5px;
+    box-shadow: 1px 1px 3px #cccccc;
 }
 
-button {
-    margin: 10px 0;
+input {
+    border: 1px solid #e5e7eb;
+    border-color: #E5E7EB;
+    border-radius: 3px;
+    height: 30px;
+    width: 200px;
+}
+
+input:user-invalid {
+  border: 2px solid red;
+}
+
+input:focus {
+    outline: none;
+    border: 1px solid blue;
+    box-shadow: 0px 0px 5px #cccccc;
 }
